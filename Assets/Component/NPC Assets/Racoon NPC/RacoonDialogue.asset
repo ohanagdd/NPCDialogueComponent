@@ -20,6 +20,6 @@ MonoBehaviour:
     the stairs she has a task for you!
   autoProgressLines: 0100
   autoProgressDelay: 1.5
-  typingSpeed: 0.05
+  typingSpeed: 2.1
   voiceSound: {fileID: 8300000, guid: dd8758e94516cb4429e7d3484d319865, type: 3}
   voicePitch: 1

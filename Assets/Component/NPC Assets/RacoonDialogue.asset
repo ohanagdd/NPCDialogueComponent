@@ -19,4 +19,4 @@ MonoBehaviour:
   - something strange is happening in this village, please help!
   autoProgressLines: 0100
   autoProgressDelay: 1.5
-  typingSpeed: 0.1
+  typingSpeed: 0.05

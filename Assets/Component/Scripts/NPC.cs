@@ -11,7 +11,12 @@ public class NPC : MonoBehaviour, IInteractable
     public Image portraitImage;
 
     private int dialogueIndex;
-    private bool isTyping, isDialogueActive;
+    [SerializeField]private bool isTyping, isDialogueActive;
+
+    public void Update()
+    {
+        Debug.Log("woooo");
+    }
 
     public bool CanInteract()
     {
@@ -20,8 +25,7 @@ public class NPC : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        if (dialogueData == null || (!isDialogueActive))
-            return;
+        Debug.Log("wickity doo");
 
         if (isDialogueActive)
         {
@@ -31,17 +35,25 @@ public class NPC : MonoBehaviour, IInteractable
         {
             StartDialogue();
         }
+
+
+        if (dialogueData == null || (!isDialogueActive))
+            return;
+
+        
     }
 
     void StartDialogue()
     {
+        Debug.Log("I'm Cool");
+        dialoguePanel.SetActive(true);
         isDialogueActive = true;
         dialogueIndex = 0;
 
         nameText.SetText(dialogueData.npcName);
         portraitImage.sprite = dialogueData.npcPortrait;
 
-        dialoguePanel.SetActive(true);
+        
         //PauseController.SetPause(true); dont have a pause controller
 
         StartCoroutine(TypeLine());

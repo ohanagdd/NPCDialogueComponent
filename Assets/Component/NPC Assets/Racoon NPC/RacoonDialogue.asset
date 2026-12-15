@@ -16,10 +16,7 @@ MonoBehaviour:
   npcPortrait: {fileID: 21300000, guid: 11443e4e34cd02e4cba17fc5bdd20117, type: 3}
   dialogueLines:
   - Hello adventurer!
-  - something strange is happening in this village, please go talk to the lady by
-    the stairs she has a task for you!
+  - something strange is happening in this village, please help!
   autoProgressLines: 0100
   autoProgressDelay: 1.5
-  typingSpeed: 2.1
-  voiceSound: {fileID: 8300000, guid: dd8758e94516cb4429e7d3484d319865, type: 3}
-  voicePitch: 1
+  typingSpeed: 0.1

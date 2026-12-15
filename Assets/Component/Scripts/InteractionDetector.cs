@@ -18,6 +18,7 @@ public class InteractionDetector : MonoBehaviour
     {
         if (context.performed)
         {
+            Debug.Log("Performed");
             interactableInRange?.Interact();
         }
     }
